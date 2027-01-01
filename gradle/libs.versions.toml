@@ -7,10 +7,11 @@ spotless = "8.11.0"
 springCloud = "2025.1.4"
 springShell = "4.0.3"
 mockk = "1.14.11"
+springmockk = "5.0.1"
 springdoc = "3.2.0"
 kostackEventDispatcher = "1.3.0"
 kostackSpringTools = "1.1.0"
-kostackDatabaseTools = "1.2.0-rc1"
+kostackDatabaseTools = "1.2.0"
 kostackFixtures = "1.2.0"
 kostackJwtSecurity = "2.0.1"
 
@@ -18,6 +19,7 @@ kostackJwtSecurity = "2.0.1"
 spring-cloud-bom = { module = "org.springframework.cloud:spring-cloud-dependencies", version.ref = "springCloud" }
 spring-shell-bom = { module = "org.springframework.shell:spring-shell-dependencies", version.ref = "springShell" }
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+springmockk = { module = "com.ninja-squad:springmockk", version.ref = "springmockk" }
 springdoc-webflux-scalar = { module = "org.springdoc:springdoc-openapi-starter-webflux-scalar", version.ref = "springdoc" }
 kostack-event-dispatcher = { module = "io.github.kostack:event-dispatcher", version.ref = "kostackEventDispatcher" }
 kostack-spring-tools = { module = "io.github.kostack:spring-tools", version.ref = "kostackSpringTools" }

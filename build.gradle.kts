@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "io.github.kostack"
-version = providers.gradleProperty("projectVersion").getOrElse("1.1.2")
+version = providers.gradleProperty("projectVersion").getOrElse("1.1.4")
 description = "Gradle conventions for kostack Spring Boot services"
 
 repositories {
@@ -67,6 +67,7 @@ val generateKostackVersions =
         put("SPRING_CLOUD", libs.versions.springCloud)
         put("SPRING_SHELL", libs.versions.springShell)
         put("MOCKK", libs.versions.mockk)
+        put("SPRINGMOCKK", libs.springmockk.asCoordinates())
         put("SPRINGDOC_WEBFLUX_SCALAR", libs.springdoc.webflux.scalar.asCoordinates())
         put("KOSTACK_EVENT_DISPATCHER", libs.kostack.event.dispatcher.asCoordinates())
         put("KOSTACK_SPRING_TOOLS", libs.kostack.spring.tools.asCoordinates())

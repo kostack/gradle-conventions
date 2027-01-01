@@ -87,6 +87,8 @@ dependencies {
   testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
   testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test")
   testImplementation("io.mockk:mockk:${KostackVersions.MOCKK}")
+  testImplementation(KostackVersions.SPRINGMOCKK)
+  testImplementation("org.awaitility:awaitility-kotlin")
   testImplementation(kotlin("test"))
   testImplementation("org.springframework.boot:spring-boot-testcontainers")
   testImplementation("org.testcontainers:testcontainers-junit-jupiter")

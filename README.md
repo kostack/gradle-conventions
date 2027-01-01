@@ -127,7 +127,7 @@ plugins. They come with the convention plugin.
 | Messaging | `spring-cloud-starter-stream-rabbit` |
 | Shell | `spring-shell-starter`, `spring-shell-jline` |
 | kostack | `event-dispatcher`, `spring-tools`, `database-tools`, `fixtures`, `jwt-security` |
-| Test | `spring-boot-starter-test`, `reactor-test`, `kotlin-test`, `kotlin-test-junit5`, `kotlinx-coroutines-test`, `mockk`, `junit-platform-launcher` (runtime) |
+| Test | `spring-boot-starter-test`, `reactor-test`, `kotlin-test`, `kotlin-test-junit5`, `kotlinx-coroutines-test`, `mockk`, `springmockk`, `awaitility-kotlin`, `junit-platform-launcher` (runtime) |
 
 Data access is not included, because it differs between services: Mongo, R2DBC, Flyway, JDBC and database drivers.
 Add those in the service.
@@ -213,6 +213,7 @@ dependencies {
 |---|---|
 | `libs.springdoc.webflux.scalar` | `org.springdoc:springdoc-openapi-starter-webflux-scalar` (already added by the plugin) |
 | `libs.mockk` | `io.mockk:mockk` (already added by the plugin) |
+| `libs.springmockk` | `com.ninja-squad:springmockk` (already added by the plugin) |
 | `libs.kostack.*` | kostack libraries (already added by the plugin) |
 | `libs.spring.cloud.bom`, `libs.spring.shell.bom` | BOMs (already imported by the plugin) |
 
